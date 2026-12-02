@@ -1,0 +1,9 @@
+
+streamlit
+ollama
+chromadb
+sentence-transformers
+pypdf
+langgraph
+torch
+torchvision
